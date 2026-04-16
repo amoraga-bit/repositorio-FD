@@ -15,3 +15,8 @@ Me desempeño como docente en Desarrollo de Software en el INGO de San Francisco
 * Practicar senderismo.
 * Fotografiar paisajes.
 * Tomar café en una hamaca bajo un pino.
+
+## Viajes que realizo
+
+* Me gusta viajar a diferentes partes de El Salvador.
+
