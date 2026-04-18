@@ -20,3 +20,12 @@ Me desempeño como docente en Desarrollo de Software en el INGO de San Francisco
 
 * Me gusta viajar a diferentes partes de El Salvador.
 
+## Tarea de la formacion del MINEDUCYT
+
+- Tarea 1: sobre IA.
+- Tarea 2: sobre GEM's.
+- Tarea 3: sobre RAG.
+- Tarea 4: Pipeline de IA.
+- Tarea 5: Sobre n8n.
+- Tarea 6: Sobre github.
+
